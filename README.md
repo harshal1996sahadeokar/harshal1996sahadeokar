@@ -56,7 +56,7 @@ I build and run cloud platforms on AWS (and Azure): infrastructure as code, CI/C
 - _No recent public activity_
 <!-- RECENT_ACTIVITY:END -->
 
-<sub>Last refreshed: <!-- UPDATED:START -->2026-12-25 12:17 IST<!-- UPDATED:END --> · refreshed daily by GitHub Actions</sub>
+<sub>Last refreshed: <!-- UPDATED:START -->2026-12-26 11:59 IST<!-- UPDATED:END --> · refreshed daily by GitHub Actions</sub>
 
 ---
 
